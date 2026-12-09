@@ -1,13 +1,13 @@
 ## Privacy
 
-Privacy Policy for G-drive rclone integration
+Privacy Policy for "G-drive rclone integration"
 
 Last updated: December 9, 2026
 Contact: George — george.laking@gmail.com
 
 1. Purpose and Scope
 
-[Your App Name] is a personal OAuth client used solely by the owner ([Your Name]) to connect rclone to their own Google Drive account. It is not offered to the public and is not intended to access or process data belonging to any other person.
+"G-drive rclone integration" is a personal OAuth client used solely by the owner (George) to connect rclone to their own Google Drive account. It is not offered to the public and is not intended to access or process data belonging to any other person.
 
 2. Data Access and Permissions
 
