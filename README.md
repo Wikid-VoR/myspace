@@ -1,5 +1,5 @@
 # myspace
-Website
+![Logo](./assets/IMG_1489_preview-small.png)
 
 [Verification](googleedda02c8aeef79e5.html)
 
